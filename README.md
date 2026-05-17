@@ -138,4 +138,17 @@ Jhoiner Rafael Lambraño Meza
 Andres Quintana
 Fher Hernandez
 
+---
+
+# Documentación
+
+## Guía de instalación completa
+
+Para descargar, instalar y ejecutar el proyecto paso a paso:
+
+[Ver guía de instalación](./INSTALACION.md)
+
+
+---
+
 Proyecto universitario.
